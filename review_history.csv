@@ -1,0 +1,11 @@
+history_id,word_id,word,rating,interval_before,interval_after,ease_factor_after,timestamp,user_id
+h-101,v-001,Ephemeral,medium,0,1,2.5,2026-08-19T18:52:37,u-demo
+h-102,v-002,Ubiquitous,easy,1,2,2.65,2026-08-18T18:52:37,u-demo
+h-103,v-004,Mellifluous,easy,2,4,2.7,2026-08-16T18:52:37,u-demo
+h-104,v-005,Pernicious,hard,2,1,2.3,2026-08-19T18:52:37,u-demo
+h-105,v-010,Fastidious,easy,4,7,2.8,2026-08-18T18:52:37,u-demo
+h-fae575,v-001,Ephemeral,medium,0,1,2.5,2026-08-19T19:45:33,u-446420
+h-07662d,,Ubiquitous,easy,1,2,2.65,2026-08-18T19:45:33,u-446420
+h-bd5ffc,,Mellifluous,easy,2,4,2.7,2026-08-16T19:45:33,u-446420
+h-a81f5a,,Pernicious,hard,2,1,2.3,2026-08-19T19:45:33,u-446420
+h-190467,,Fastidious,easy,4,7,2.8,2026-08-18T19:45:33,u-446420
